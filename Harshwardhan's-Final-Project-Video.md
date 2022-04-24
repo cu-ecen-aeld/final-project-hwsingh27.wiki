@@ -6,7 +6,7 @@ This page provides an overview of Harshwardhan's contribution to the AESD Final 
 See <TODO: insert link to video>
 
 The video demonstrates:
-* Buildroot environment setup at the client side (WiFi and SSH).
+* Buildroot environment setup at the client-side (WiFi and SSH).
 * Interfacing the MLX90614 contactless temperature sensor over an I2C communication protocol.
 * Establishing the communication between server and client to transfer the data fetched by MLX90614.
 * Integrating HTU21D (humidity) and MLX90614 (temperature) sensors on the same I2C bus.
@@ -22,5 +22,5 @@ My most difficult challenge when implementing this project were:
 The most important topics I learned from this project were:
 * Learned more about the buildroot environment.
 * Learned the WiFi setup and SSH configuration.
-* Understood the working of I2C protocol while interfacing the sensor with the Raspberry Pi 3 B+.
-* Learned more about the functions `socket()`, `bind()`, `listen()`, `accept()` and `connect()` in socket programming while establishing the communication between the server and the client.
+* Understood the working of the I2C protocol while interfacing the sensor with the Raspberry Pi 3 B+.
+* Learned more about `socket()`, `bind()`, `listen()`, `accept()` and `connect()` functions in socket programming while establishing the communication between the server and the client.
