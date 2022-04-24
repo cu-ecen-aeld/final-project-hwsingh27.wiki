@@ -15,7 +15,7 @@ The video demonstrates:
 ## Challenges
 My most difficult challenge when implementing this project were:
 * Interfaced the temperature sensor (MLX90614) by exploring various resources such as the datasheet to understand the working of the sensor and the procedure to fetch the data from it.
-* Explored more about `linux/i2c-dev.h` and `linux/i2c.h` libraries to make use of these while writing the user-space I2C driver that reads from and writes to the temperature sensor (using C programming).
+* Explored the working of `linux/i2c-dev.h` and `linux/i2c.h` libraries to make use of these while writing the user-space I2C driver that reads from and writes to the temperature sensor (using C programming).
 * Figured out how to avoid the truncation of data when transmitted from the server to the client.
 
 ## Lessons Learned
