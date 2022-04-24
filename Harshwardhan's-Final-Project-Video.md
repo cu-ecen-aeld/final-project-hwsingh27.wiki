@@ -6,7 +6,7 @@ This page provides an overview of Harshwardhan's contribution to the AESD Final 
 See <TODO: insert link to video>
 
 The video demonstrates:
-* Buildroot environment setup at the client-side (WiFi and SSH).
+* Buildroot environment setup at the client-side (including WiFi and SSH).
 * Interfacing the MLX90614 contactless temperature sensor over an I2C communication protocol.
 * Establishing the communication between server and client to transfer the data fetched by MLX90614.
 * Integrating HTU21D (humidity) and MLX90614 (temperature) sensors on the same I2C bus.
