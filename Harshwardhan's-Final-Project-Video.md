@@ -1,25 +1,26 @@
 # Overview
 
-This page provide's an overview of <studentname's> contribution to the AESD Final Project <Projectname>
+This page provides an overview of Harshwardhan's contribution to the AESD Final Project "Busbar Monitoring System"
 
 # Video Outline
 See <TODO: insert link to video>
 
 The video demonstrates:
-* Setup of widget X
-* Connect to widget X using widget Y
-* Show feature Z of Widget X
+* Buildroot environment setup at the client side (WiFi and SSH).
+* Interfacing the MLX90614 contactless temperature sensor over an I2C communication protocol.
+* Establishing the communication between server and client to transfer the data fetched by MLX90614.
+* Integrating HTU21D (humidity) and MLX90614 (temperature) sensors on the same I2C bus.
+* Transmitting the data from both the sensors simultaneously over socket communication (server to client).
 
 ## Challenges
 My most difficult challenge when implementing this project were:
-* Challenge 1
-* Challenge 2
-* ...
+* Interfaced the temperature sensor (MLX90614) by exploring various resources such as the datasheet to understand the working of the sensor and the procedure to fetch the data from it.
+* Explored more about `linux/i2c-dev.h` and `linux/i2c.h` libraries to make use of these while writing the user-space I2C driver that reads from and writes to the temperature sensor (using C programming).
+* Figured out how to avoid the truncation of data when transmitted from the server to the client.
 
 ## Lessons Learned
 The most important topics I learned from this project were:
-* Lesson 1
-* Lesson 2
-* ...
-
-
+* Learned more about the buildroot environment.
+* Learned the WiFi setup and SSH configuration.
+* Understood the working of I2C protocol while interfacing the sensor with the Raspberry Pi 3 B+.
+* Learned more about the functions `socket()`, `bind()`, `listen()`, `accept()` and `connect()` in socket programming while establishing the communication between the server and the client.
