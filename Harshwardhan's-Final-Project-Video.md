@@ -3,7 +3,7 @@
 This page provides an overview of Harshwardhan's contribution to the AESD Final Project "Busbar Monitoring System"
 
 # Video Outline
-See [Project Video](https://drive.google.com/drive/folders/1VZ31vE2IumHZspa062ijduVHY-mTmI4x?usp=sharing) here
+See [Project Video](https://drive.google.com/file/d/1tqk96Kl3z3UGqhLRLto8L4-hxzkuN1LY/view?usp=sharing) here
 
 The video demonstrates:
 * Buildroot environment setup at the client-side (including WiFi and SSH).
